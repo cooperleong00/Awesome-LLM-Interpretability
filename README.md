@@ -376,6 +376,7 @@ A curated list of LLM Interpretability related material.
 * **Retrieval Head Mechanistically Explains Long-Context Factuality** [[arxiv 2404]](http://arxiv.org/abs/2404.15574)
 * **Iteration Head: A Mechanistic Study of Chain-of-Thought** [[arxiv 2406]](https://arxiv.org/abs/2406.02128)
 * **When Attention Sink Emerges in Language Models: An Empirical View** [[arxiv 2410]](https://arxiv.org/abs/2410.10781)
+* **Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals** [[NeurIPS 2025]](https://arxiv.org/abs/2502.01025) [[code]](https://github.com/ruoyuxie/when-to-stop)
 
 ##### MLP/FFN
 
