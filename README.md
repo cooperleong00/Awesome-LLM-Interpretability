@@ -491,6 +491,7 @@ A curated list of LLM Interpretability related material.
 * **Towards Inference-time Category-wise Safety Steering for Large Language Models** [[arxiv 2410]](https://arxiv.org/abs/2410.01174)
 * **A Timeline and Analysis for Representation Plasticity in Large Language Models** [[arxiv 2410]](https://arxiv.org/abs/2410.06225)
 * **Semantics-Adaptive Activation Intervention for LLMs via Dynamic Steering Vectors** [[arxiv 2410]](https://arxiv.org/abs/2410.12299)
+* **Persona Dosing: Calibrated Activation Steering for Graded Trait Control** [[arxiv 2609]](https://arxiv.org/abs/2609.36388)
 
 ##### Knowledge/Model Editing
 
